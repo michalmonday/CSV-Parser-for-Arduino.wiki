@@ -41,7 +41,7 @@ Free heap (before creating CSV_Parser) = 45888
 Free heap (after creating CSV_Parser) = 45304  
 45888 - 45304 = 584  
 
-Existence of each column increases overhead by at around 9 bytes (even if there's only 1 row). So the overhead is relatively high when large number of columns is used in CSV file.  
+Existence of each column increases overhead by around 9 bytes (even if there's only 1 row). So the overhead is relatively high when large number of columns is used in CSV file.  
   
 
 
