@@ -43,5 +43,5 @@ Free heap (after creating CSV_Parser) = 45304
 
 Existence of each column increases overhead by around 9 bytes (even if there's only 1 row). So the overhead is relatively high when large number of columns is used in CSV file.  
   
-
+Notice that the data in text form (excluding commas and new lines) has around 1180 characters. So using this parser (which allows to set type through "format" parameter) allows to decrease space taken by data (as compared to CSV parsers that only store data as strings).  
 
